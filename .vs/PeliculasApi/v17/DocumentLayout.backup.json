@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C81CDB1-7359-4BCE-A42F-FDB765572612}|PeliculasApi.csproj|c:\\users\\jcfernandez\\source\\repos\\peliculasapi\\controllers\\peliculascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C81CDB1-7359-4BCE-A42F-FDB765572612}|PeliculasApi.csproj|solutionrelative:controllers\\peliculascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C81CDB1-7359-4BCE-A42F-FDB765572612}|PeliculasApi.csproj|c:\\users\\jcfernandez\\source\\repos\\peliculasapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C81CDB1-7359-4BCE-A42F-FDB765572612}|PeliculasApi.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C81CDB1-7359-4BCE-A42F-FDB765572612}|PeliculasApi.csproj|c:\\users\\jcfernandez\\source\\repos\\peliculasapi\\dtos\\putpeliculadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C81CDB1-7359-4BCE-A42F-FDB765572612}|PeliculasApi.csproj|solutionrelative:dtos\\putpeliculadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C81CDB1-7359-4BCE-A42F-FDB765572612}|PeliculasApi.csproj|c:\\users\\jcfernandez\\source\\repos\\peliculasapi\\dtos\\postpeliculadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C81CDB1-7359-4BCE-A42F-FDB765572612}|PeliculasApi.csproj|solutionrelative:dtos\\postpeliculadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C81CDB1-7359-4BCE-A42F-FDB765572612}|PeliculasApi.csproj|c:\\users\\jcfernandez\\source\\repos\\peliculasapi\\dtos\\getinfobasicadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C81CDB1-7359-4BCE-A42F-FDB765572612}|PeliculasApi.csproj|solutionrelative:dtos\\getinfobasicadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PeliculasController.cs",
+              "DocumentMoniker": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\Controllers\\PeliculasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PeliculasController.cs",
+              "ToolTip": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\Controllers\\PeliculasController.cs",
+              "RelativeToolTip": "Controllers\\PeliculasController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:09:39.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PutPeliculaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\DTOs\\PutPeliculaDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\PutPeliculaDTO.cs",
+              "ToolTip": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\DTOs\\PutPeliculaDTO.cs",
+              "RelativeToolTip": "DTOs\\PutPeliculaDTO.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvx4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T15:09:57.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:33:52.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetInfoBasicaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\DTOs\\GetInfoBasicaDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\GetInfoBasicaDTO.cs",
+              "ToolTip": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\DTOs\\GetInfoBasicaDTO.cs",
+              "RelativeToolTip": "DTOs\\GetInfoBasicaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T16:34:42.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PostPeliculaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\DTOs\\PostPeliculaDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\PostPeliculaDTO.cs",
+              "ToolTip": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\DTOs\\PostPeliculaDTO.cs",
+              "RelativeToolTip": "DTOs\\PostPeliculaDTO.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T17:17:28.132Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
