@@ -99,34 +99,6 @@ namespace PeliculasApi.Controllers
 
 
 
-        // Get info básica (Id, Título, Género y Sinopsis) por id
-
-        /// <summary>Devuelve información básica: Id, Título, Género y Sinopsis</summary>
-        /// <returns>Lista completa</returns>
-
-        [HttpGet("{id}/infoBasica")]
-        public async Task<ActionResult<GetInfoBasicaDTO>> GetInfoBasicaById(int id)
-        {
-            var pelicula = await _context.Peliculas.FindAsync(id); // Consulta la Base de datos y trae la película con el id indicado
-
-            if (pelicula == null)
-            {
-                return NotFound("No se ha encontrado ninguna película con ese Id"); // Si no existe la película con ese id devuelve 404
-            }
-
-            var peliculaDto = new GetInfoBasicaDTO // Mapeamos la película a un DTO que solo tiene los campos básicos
-            {
-                Id = pelicula.Id,
-                Titulo = pelicula.Titulo,
-                Genero = pelicula.Genero,
-                Sinopsis = pelicula.Sinopsis
-            };
-
-            return (peliculaDto); // Devolemos al cliente el DTO con la info básica
-        }
-
-
-
         // Get por género
 
         /// <summary>Devuelve todas las películas que coincidan con el género introducido</summary>
@@ -579,60 +551,6 @@ namespace PeliculasApi.Controllers
             // y lo segundo la ruta donde está guardado el archivo
         }
 
-
-
-
-        // Exportar a JSON por id
-
-        /// <summary>Exportas únicamente a JSON la película con el Id que indiques</summary>
-        /// <returns>Lista completa</returns>
-
-
-        // El símbolo $ dignifica que el texto es interpolado, es decir, que puede tener {} dentro lo que significa que se pueden poner variables.
-        // así puedo por ejemplo poner el nombre de una variable o el id para guardarlo de una forma específica
-        [HttpGet("exportar/json/{id}")] // Hará un get y luego exportará a JSON
-        public async Task<ActionResult> ExportarPeliculaPorIdAJson(int id) // Método asíncrono que un ActionResult, es decir una acción http 
-        {
-            var pelicula = await _context.Peliculas.FindAsync(id); // Cargo la película de la Base de datos en una variable pelicula
-
-            if (pelicula == null) // Valido que existe una película con ese Id
-            {
-                return NotFound("No hay ninguna película con ese ID");
-            }
-
-            var peliculaDto = new GetAllPeliculasDTO // Mapea la película a DTO
-            {
-                Id = pelicula.Id,
-                Titulo = pelicula.Titulo,
-                Director = pelicula.Director,
-                AnhoLanzamiento = pelicula.AnhoLanzamiento,
-                Genero = pelicula.Genero,
-                Sinopsis = pelicula.Sinopsis,
-                RutaImagen = pelicula.RutaImagen
-            };
-
-            var json = System.Text.Json.JsonSerializer.Serialize(peliculaDto, new System.Text.Json.JsonSerializerOptions
-            {
-                WriteIndented = true // Para que el JSON esté bien formateado y no esté todo en una linea
-
-            }); // Convierte la lista de DTO a JSON (Serializar) con el metodo JsonSerializer
-
-            var nombreArchivo = $"exportada_{id}.json"; // Defino el nombre del archivo que se va a guardar
-            var rutaCarpeta = Path.Combine(_env.ContentRootPath, "exportadoJsonId"); // Esta es la ruta a la que va a ir. Raíz del proyecto + carpeta exportadoJson
-
-            if (!Directory.Exists(rutaCarpeta)) // Comprueba si existe la carpeta exportadoJson, si no existe la crea
-            {
-                Directory.CreateDirectory(rutaCarpeta);
-            }
-
-            var rutaCompletaArchivo = Path.Combine(rutaCarpeta, nombreArchivo); // Crea la ruta final del archivo
-
-            await System.IO.File.WriteAllTextAsync(rutaCompletaArchivo, json); // Escribe el JSON en el archivo.
-                                                                               // Recibe la ruta(rutaCompletaArchivo) y el JSON (json)
-
-            return Ok(new { mensaje = "Se ha exportado la película", ruta = $"exportadoJsonId/{nombreArchivo}" });
-            // Esta variable ruta lo que hace es ayudar al cliente que lo ve donde está el archivo
-        }
 
 
 

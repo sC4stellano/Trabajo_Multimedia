@@ -26,7 +26,6 @@
 	
 
   <ItemGroup>
-    <Folder Include="exportadoJsonId\" />
     <Folder Include="exportadoJson\" />
     <Folder Include="exportadoCsv\" />
     <Folder Include="Posters\" />

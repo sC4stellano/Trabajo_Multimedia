@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "zAh5/Y31QKQ=",
+  "dgSpecHash": "3BbCr/IzqkI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\PeliculasApi.csproj",
+  "projectFilePath": "C:\\Users\\jcfernandez\\Desktop\\PeliculasApiCopia\\PeliculasApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\jcfernandez\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\jcfernandez\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\6.0.0\\microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512",

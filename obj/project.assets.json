@@ -2807,11 +2807,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\PeliculasApi.csproj",
+      "projectUniqueName": "C:\\Users\\jcfernandez\\Desktop\\PeliculasApiCopia\\PeliculasApi.csproj",
       "projectName": "PeliculasApi",
-      "projectPath": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\PeliculasApi.csproj",
+      "projectPath": "C:\\Users\\jcfernandez\\Desktop\\PeliculasApiCopia\\PeliculasApi.csproj",
       "packagesPath": "C:\\Users\\jcfernandez\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\jcfernandez\\source\\repos\\PeliculasApi\\obj\\",
+      "outputPath": "C:\\Users\\jcfernandez\\Desktop\\PeliculasApiCopia\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
