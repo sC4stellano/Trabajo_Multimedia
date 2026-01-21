@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|c:\\users\\sjcastellano\\desktop\\trabajomultimediamaui\\trabajomultimediamaui\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|solutionrelative:trabajomultimediamaui\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|c:\\users\\sjcastellano\\desktop\\trabajomultimediamaui\\trabajomultimediamaui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|solutionrelative:trabajomultimediamaui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|c:\\users\\sjcastellano\\desktop\\trabajomultimediamaui\\trabajomultimediamaui\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|solutionrelative:trabajomultimediamaui\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|c:\\users\\sjcastellano\\desktop\\trabajomultimediamaui\\trabajomultimediamaui\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|solutionrelative:trabajomultimediamaui\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|c:\\users\\sjcastellano\\desktop\\trabajomultimediamaui\\trabajomultimediamaui\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|solutionrelative:trabajomultimediamaui\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|c:\\users\\sjcastellano\\desktop\\trabajomultimediamaui\\trabajomultimediamaui\\services\\irestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|solutionrelative:trabajomultimediamaui\\services\\irestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|c:\\users\\sjcastellano\\desktop\\trabajomultimediamaui\\trabajomultimediamaui\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|solutionrelative:trabajomultimediamaui\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|c:\\users\\sjcastellano\\desktop\\trabajomultimediamaui\\trabajomultimediamaui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|solutionrelative:trabajomultimediamaui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|c:\\users\\sjcastellano\\desktop\\trabajomultimediamaui\\trabajomultimediamaui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C3CF9F3F-8636-432F-A5CA-1721D8F79DB7}|TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI.csproj|solutionrelative:trabajomultimediamaui\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "TrabajoMultimediaMAUI\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "TrabajoMultimediaMAUI\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T18:10:39.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "TrabajoMultimediaMAUI\\Views\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "TrabajoMultimediaMAUI\\Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T18:08:17.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "TrabajoMultimediaMAUI\\Views\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "TrabajoMultimediaMAUI\\Views\\LoginPage.xaml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T18:02:47.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\MainPage.xaml",
+              "RelativeDocumentMoniker": "TrabajoMultimediaMAUI\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\MainPage.xaml",
+              "RelativeToolTip": "TrabajoMultimediaMAUI\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T17:53:20.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IRestService.cs",
+              "DocumentMoniker": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\Services\\IRestService.cs",
+              "RelativeDocumentMoniker": "TrabajoMultimediaMAUI\\Services\\IRestService.cs",
+              "ToolTip": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\Services\\IRestService.cs",
+              "RelativeToolTip": "TrabajoMultimediaMAUI\\Services\\IRestService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T17:52:02.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "TrabajoMultimediaMAUI\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\Models\\Movie.cs",
+              "RelativeToolTip": "TrabajoMultimediaMAUI\\Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T17:49:12.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "TrabajoMultimediaMAUI\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\AppShell.xaml.cs",
+              "RelativeToolTip": "TrabajoMultimediaMAUI\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T17:45:46.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\AppShell.xaml",
+              "RelativeDocumentMoniker": "TrabajoMultimediaMAUI\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\AppShell.xaml",
+              "RelativeToolTip": "TrabajoMultimediaMAUI\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-21T17:43:37.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "TrabajoMultimediaMAUI\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\sjcastellano\\Desktop\\TrabajoMultimediaMAUI\\TrabajoMultimediaMAUI\\MauiProgram.cs",
+              "RelativeToolTip": "TrabajoMultimediaMAUI\\MauiProgram.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T17:37:13.483Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

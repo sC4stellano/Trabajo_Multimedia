@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="TrabajoMultimediaMAUI.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:TrabajoMultimediaMAUI"
+    Title="TrabajoMultimediaMAUI">
+
+    <!-- Login como página inicial (modal o ruta inicial) -->
+    <ShellContent Route="login" ContentTemplate="{DataTemplate local:LoginPage}" />
+
+    <!-- Flyout para secciones autenticadas -->
+    <FlyoutItem Title="Movie" Route="peliculas" Icon="list.png">
+        <ShellContent Route="listapeliculas" Title="Lista" ContentTemplate="{DataTemplate local:PeliculasPage}" />
+        <ShellContent Route="agregarpelicula" Title="Agregar" ContentTemplate="{DataTemplate local:AgregarPeliculaPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Búsquedas" Route="busquedas" Icon="search.png">
+        <ShellContent Route="buscarpor" Title="Por Género/Año" ContentTemplate="{DataTemplate local:BuscarPeliculasPage}" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Exportar" Route="exportar" Icon="download.png">
+        <ShellContent Route="exportjson" Title="JSON/CSV" ContentTemplate="{DataTemplate local:ExportPage}" />
+    </FlyoutItem>
+
+    <MenuItem Title="Cerrar Sesión" Command="{Binding LogoutCommand}" />
+</Shell>
