@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TrabajoMultimediaMAUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+b4fd8778c67fa249256401d88f8c76d26a6e3531")]
 [assembly: System.Reflection.AssemblyProductAttribute("TrabajoMultimediaMAUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TrabajoMultimediaMAUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

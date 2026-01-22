@@ -1,0 +1,6 @@
+@PeliculasApi_HostAddress = http://localhost:5240
+
+GET {{PeliculasApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
